@@ -51,7 +51,7 @@ dependencies = [
   "openai~=1.68.2",
   "openinference-instrumentation-langchain",
   "openinference-instrumentation-openai",
-  "orjson==3.10.15",
+  "orjson==3.11.6",
   "packaging==24.2",
   "propcache==0.2.1",
   "pyarrow>=15.0.0",
